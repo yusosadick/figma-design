@@ -1,0 +1,8 @@
+.cursor/*.log
+.cursor/debug*.log
+
+node_modules/
+dist/
+.env*
+_build-*.log
+_staging_unused/

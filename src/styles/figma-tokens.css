@@ -1,0 +1,38 @@
+:root {
+  --color-figma-bg: #141416;
+  --color-figma-surface: #18191d;
+  --color-figma-border: #23262F;
+  --color-figma-text-muted: #777E91;
+  --color-figma-accent: #43f8d3;
+  --color-figma-text-secondary: #b1b5c3;
+  --color-figma-mint: #43f8d3;
+  --color-figma-gray: #8b8f99;
+  --color-figma-green: #58BD7D;
+
+  --color-accent-hover: #2dd4b4;
+  --color-accent-glow: rgba(67, 248, 211, 0.3);
+
+  --gradient-mint-teal: linear-gradient(135deg, #43f8d3 0%, #2dd4b4 100%);
+  --gradient-mint-cyan: linear-gradient(135deg, #43f8d3 0%, #00d9ff 100%);
+  --gradient-mint-indigo: linear-gradient(135deg, #43f8d3 0%, #818cf8 100%);
+  --gradient-mint-lavender: linear-gradient(135deg, #43f8d3 0%, #c084fc 100%);
+  --gradient-aurora: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(67,248,211,0.15) 0%, transparent 60%);
+  --gradient-mesh-1: radial-gradient(circle at 20% 30%, rgba(67,248,211,0.12) 0%, transparent 50%), radial-gradient(circle at 80% 70%, rgba(192,132,252,0.10) 0%, transparent 50%);
+  --gradient-border-premium: linear-gradient(135deg, #43f8d3 0%, #c084fc 100%);
+  --gradient-text-hero: linear-gradient(135deg, #43f8d3 0%, #818cf8 50%, #c084fc 100%);
+}
+
+@theme inline {
+  --color-figma-bg: var(--color-figma-bg);
+  --color-figma-surface: var(--color-figma-surface);
+  --color-figma-border: var(--color-figma-border);
+  --color-figma-text-muted: var(--color-figma-text-muted);
+  --color-figma-accent: var(--color-figma-accent);
+  --color-figma-text-secondary: var(--color-figma-text-secondary);
+  --color-figma-mint: var(--color-figma-mint);
+  --color-figma-gray: var(--color-figma-gray);
+  --color-figma-green: var(--color-figma-green);
+  
+  --color-accent-hover: var(--color-accent-hover);
+  --color-accent-glow: var(--color-accent-glow);
+}
